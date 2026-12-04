@@ -1,5 +1,3 @@
-<details>
-<summary>ASCII Portrait</summary>
 
 ```text
 
@@ -26,4 +24,3 @@
 
 ```
 
-</details>
