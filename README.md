@@ -17,8 +17,11 @@ Estudante de **Bacharelado em Inteligência Artificial** na UFCAT e **Técnico e
 ## Tecnologias
 
 **Linguagens:** Python · JavaScript · PHP · SQL
+
 **Web:** Django · HTML · CSS · MySQL
+
 **IA:** PyTorch · agentes de IA · engenharia de prompt
+
 **Ferramentas:** Git · GitHub · Google Apps Script
 
 ## Idiomas
